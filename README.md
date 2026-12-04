@@ -1,6 +1,6 @@
 # veterinary-clinic-database
 A relational MySQL database for managing veterinarians, pet owners, pets, and appointments in a veterinary clinic.
-
+```sql
 DROP DATABASE IF EXISTS PetClinicDB;
 CREATE DATABASE PetClinicDB;
 USE PetClinicDB;
@@ -51,3 +51,4 @@ FROM Owners;
 SELECT PetsID, Name, Weight, Type
 FROM Pets
 WHERE Weight BETWEEN 3 AND 5;
+```
